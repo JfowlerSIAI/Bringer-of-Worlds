@@ -26,8 +26,9 @@ collect resources.
 On a phone, use your browser's "Add to Home Screen" to open the game from its own icon. On an
 iPhone, the home screen copy may keep its own save, so export from Safari first and import it there.
 
-To play without a connection, download `index.html` from this repository and open it. That copy
-keeps its own save too.
+To play offline, choose **Code** and **Download ZIP** in this repository. Extract the archive
+and open `index.html` in your browser. Keep the `soundtrack/` folder beside `index.html` for
+the music. Your offline copy keeps its own save.
 
 ## Your save
 
@@ -46,11 +47,21 @@ the page and receives the usual visitor information, such as your IP address. Se
 
 ## What is in this repository
 
-The built game in one file, `index.html`, with its icon, share image and web app manifest.
+The game runs from `index.html`. The repository also includes the `soundtrack/` folder,
+the game icon, a share image and the web app manifest.
+
+## Playing, modding and sharing
+
+Bringer of Worlds is free to play. You can modify your copy and share free, unofficial
+mods, patches and tools separately from the game. You can also monetize reviews, guides,
+streams and gameplay videos with the music on.
+
+Please ask before selling mods, rehosting or redistributing the game, or using its art
+or recordings separately. [Read the full permissions](LICENSE.md).
 
 ## Credits
 
-- Music: arranged from Gustav Holst's *The Planets* (1914 to 1917), using the public-domain 1921
-  edition, and synthesized in the browser.
-- Fonts: IBM Plex Sans Condensed and IBM Plex Mono, copyright IBM Corp., under the SIL Open Font
-  License 1.1. The license text is in `OFL.txt`.
+- The 16 orchestral tracks combine new music with arrangements drawn from the 1921 edition
+  of Gustav Holst's *The Planets*. The recordings use MuseScore Studio and [MuseSounds](https://sounds.musescore.org/).
+- IBM Plex Sans Condensed and IBM Plex Mono are copyright IBM Corp. The fonts use the
+  [SIL Open Font License 1.1](OFL.txt).
